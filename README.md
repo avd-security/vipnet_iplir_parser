@@ -41,13 +41,12 @@ python parser.py
 * **A (`№ п/п`)** - порядковый номер записи;
 * **B (`ID`)** - идентификатор узла;
 * **C (`Имя узла`)** - имя узла без префикса `VPN-XXXX`;
-* **D (`Внутренний IP-адрес`)** - значение `accessip`;
+* **D (`Виртуальный IP-адрес`)** - значение `accessip`;
 * **E (`Публичный IP-адрес`)** - значение `firewallip` или `-`, если поле не задано;
 * **F и далее (`Реальные IP-адреса`)** - уникальные адреса из `ip` (при наличии нескольких интерфейсов заголовок объединяется вправо).
 
 ## Ссылки
 
-* Habr: [https://habr.com/ru/users/avd_security/](https://habr.com/ru/users/avd_security/)
 * GitHub: [https://github.com/avd-security](https://github.com/avd-security)
 
 ## Дисклеймер
